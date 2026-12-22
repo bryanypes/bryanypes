@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bryan Yepes
 
-<!--
-**bryanypes/bryanypes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de último año de Ingeniería de Software en Colombia. Trabajo sobre todo en backend con Java, Spring Boot y PostgreSQL, y me interesa la seguridad de aplicaciones.
 
-Here are some ideas to get you started:
+Busco práctica o empleo junior.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos
+
+**DOCENTIA**: sistema de evaluación docente para la Corporación Universitaria Autónoma del Cauca. Soy responsable principal del backend, en equipo. Java 21, Spring Boot y PostgreSQL. El código no es público por ahora.
+
+**[HomologaIA](https://github.com/bryanypes/homologaciones-api)**: API para tramitar homologaciones académicas. Compara con IA el certificado de notas con el pensum de destino y genera la resolución en Word. FastAPI, PostgreSQL y Redis. Proyecto en equipo. [Frontend en React](https://github.com/bryanypes/homologaciones-frontend).
+
+**[Edumon](https://github.com/bryanypes/Backend-Edumon)**: API de una plataforma de gestión escolar para instituciones, docentes y familias. Node.js, Express, MongoDB y Socket.IO. Proyecto en equipo. [Despliegue con Docker](https://github.com/bryanypes/Edumon).
+
+## Tecnologías
+
+- **Principal:** Java, Spring Boot, PostgreSQL
+- **También he trabajado con:** Python, FastAPI, Node.js, Express, MongoDB, Redis
+- **Herramientas:** Docker, Git, GitHub Actions
