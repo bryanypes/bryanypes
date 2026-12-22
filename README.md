@@ -6,7 +6,7 @@ Busco práctica o empleo junior.
 
 ## Proyectos
 
-**DOCENTIA**: sistema de evaluación docente para la Corporación Universitaria Autónoma del Cauca. Soy responsable principal del backend, en equipo. Java 21, Spring Boot y PostgreSQL. El código no es público por ahora.
+**[DOCENTIA](https://github.com/bryanypes/docentia-backend)**: sistema de evaluación docente para la Corporación Universitaria Autónoma del Cauca. Soy responsable principal del backend, en equipo. Java 21, Spring Boot y PostgreSQL.
 
 **[HomologaIA](https://github.com/bryanypes/homologaciones-api)**: API para tramitar homologaciones académicas. Compara con IA el certificado de notas con el pensum de destino y genera la resolución en Word. FastAPI, PostgreSQL y Redis. Proyecto en equipo. [Frontend en React](https://github.com/bryanypes/homologaciones-frontend).
 
